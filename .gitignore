@@ -1,0 +1,5 @@
+/target/
+.vs/
+*.pdb
+*.log
+deploy*.ps1
